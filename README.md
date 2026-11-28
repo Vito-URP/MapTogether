@@ -58,6 +58,8 @@ You need to link your Discord for co-op and Claude. The rest works without an ac
 - Generators for rooms, arrays, rings and stairs
 - Snap to objects, mirror, move the pivot, drop to the ground or onto a surface
 - Measure tool, lasso select, groups and prefabs
+- Find objects by size: type a size like 10x4 in the search, or measure a gap and find the pieces that fit
+- Group rotation: select a few objects and type RX, RY or RZ to turn the whole group around its centre
 - Remove buildings from the original map
 - Your own models: bring in .dff/.txd, or .obj, .glb and .fbx, and they export ready for your server
 - Make it my model: turn any GTA building into your own model in the same spot and paint each surface, glass floors included (0x99FFFFFF)
@@ -93,6 +95,8 @@ One button starts a local open.mp server with your map in it and opens the game,
 
 - Exports CreateDynamicObject or CreateObject code, with SetObjectMaterial, material text and RemoveBuildingForPlayer
 - Imports Pawn code, Texture Studio maps (.db) and MTA maps (.map)
+- Camera paths: fixed cameras and camera moves with a preview, exported as Pawn code
+- Singleplayer mod: turns a map into a Modloader mod for GTA San Andreas, as a ZIP or installed straight into your game (Windows)
 - Saves your maps on your computer, and you can download a map file to keep a copy
 
 ### Without GTA
@@ -120,6 +124,10 @@ On Android you can map without GTA. SA-MP's own objects show up normally and GTA
 **The map doesn't load.** Make sure you picked the GTA San Andreas folder itself, the one with gta_sa.exe in it.
 
 **Co-op or Claude asks me to sign in.** Those need your Discord linked. Everything else works without it.
+
+**Discord says linked but Claude stays off.** Update to 1.5.4 or newer and the app asks you to link again. On an older version, open Co-op, press Sign out, link Discord again, then copy the new link from the Claude panel into Claude.
+
+**The singleplayer mod won't install.** The mod needs Modloader in your GTA folder: the modloader folder and modloader.asi next to gta_sa.exe. The mod window tells you which one is missing.
 
 Found a bug? Let us know on [Discord](https://discord.gg/4dCqKAmYXw).
 
