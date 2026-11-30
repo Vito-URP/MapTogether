@@ -129,7 +129,9 @@ On Android you can map without GTA. SA-MP's own objects show up normally and GTA
 
 **The singleplayer mod won't install.** The mod needs Modloader in your GTA folder: the modloader folder and modloader.asi next to gta_sa.exe. The mod window tells you which one is missing.
 
-**In singleplayer my objects are invisible and CJ falls through the map.** Export the mod again with 1.5.5 or newer. Older versions left out the lines Modloader needs, so it skipped the map's new models. If your map adds more than 5 new models, also install a limit adjuster (Open Limit Adjuster or fastman92 Limit Adjuster), or the game crashes while loading.
+**In singleplayer my objects are invisible and CJ falls through the map.** Export the mod again with 1.5.5 or newer. Older versions left out the lines Modloader needs, so it skipped the map's new models. If your map adds more than 5 new models, also install fastman92 Limit Adjuster, or the game closes while loading.
+
+**The game closes while loading my singleplayer mod.** The normal game only has room for about 16 new objects and 5 new collision models. Install fastman92 Limit Adjuster and raise its IDE object and collision limits above the number of new models your map adds (the export window shows it).
 
 Found a bug? Let us know on [Discord](https://discord.gg/4dCqKAmYXw).
 
