@@ -92,6 +92,8 @@ To set it up, open the Claude panel in the app and copy your personal link. In C
 
 One button starts a local open.mp server with your map in it and opens the game, so you can walk around your map before you put it on your server. This is on Windows only.
 
+Your own models load in the test too. You need SA-MP 0.3.DL to see them, 0.3.7 shows plain walls in their place.
+
 ### Import and export
 
 - Exports CreateDynamicObject or CreateObject code, with SetObjectMaterial, material text and RemoveBuildingForPlayer
