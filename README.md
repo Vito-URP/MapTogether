@@ -60,6 +60,7 @@ You need to link your Discord for co-op and Claude. The rest works without an ac
 - Measure tool, lasso select, groups and prefabs
 - Find objects by size: type a size like 10x4 in the search, or measure a gap and find the pieces that fit
 - Group rotation: select a few objects and type RX, RY or RZ to turn the whole group around its centre
+- Section cut: cut the map open with a plane or a box to look inside, with the cut walls filled in a colour. Good for showing off interiors
 - Remove buildings from the original map
 - Your own models: bring in .dff/.txd, or .obj, .glb and .fbx, and they export ready for your server
 - Make it my model: turn any GTA building into your own model in the same spot and paint each surface, glass floors included (0x99FFFFFF)
