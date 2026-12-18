@@ -84,7 +84,7 @@ You and your friends can work on the same map at the same time. Send someone an 
 
 Link your own Claude account (the free version also works) and tell it what you want, like "a small bar with a pool table" or "a gas station by the road". It places the objects in front of you and you can move or change anything after. It works for a single room or a whole street.
 
-To set it up, open the Claude panel in the app and copy your personal link. In Claude go to Settings, then Connectors, then "Add custom connector" and paste it.
+To set it up, open the Claude panel in the app and copy your personal link. In Claude go to Settings, then Connectors, then "Add custom connector" and paste it. After that you can type in the app's Claude box and press "Open in Claude". A new chat opens in Claude with your message ready to send.
 
 ![A bar mapped with AI by Claude](images/claude.webp)
 
