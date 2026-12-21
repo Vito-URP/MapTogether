@@ -94,6 +94,8 @@ One button starts a local open.mp server with your map in it and opens the game,
 
 Your own models load in the test too, with their collision. You need SA-MP 0.3.DL to see them, 0.3.7 shows plain walls in their place.
 
+The person button next to Test in game sets what you spawn with: skin, guns, fighting style and walk style. Changes reach the game straight away.
+
 ### Import and export
 
 - Exports CreateDynamicObject or CreateObject code, with SetObjectMaterial, material text and RemoveBuildingForPlayer
