@@ -57,7 +57,9 @@ You need to link your Discord for co-op and Claude. The rest works without an ac
 - Place along a path for fences, rails, lamps and trees
 - Generators for rooms, arrays, rings and stairs
 - Snap to objects, mirror, move the pivot, drop to the ground or onto a surface
-- Measure tool, lasso select, groups and prefabs
+- Measure tool that shows the middle of a line or splits it into thirds, fourths and more. Keep the marks on the map and snap objects to them
+- Fill an area: mark a flat area and get the objects that fit it best, already turned the right way
+- Lasso select, groups and prefabs
 - Find objects by size: type a size like 10x4 in the search, or measure a gap and find the pieces that fit
 - Group rotation: select a few objects and type RX, RY or RZ to turn the whole group around its centre
 - Section cut: cut the map open with a plane or a box to look inside, with the cut walls filled in a colour. Good for showing off interiors
