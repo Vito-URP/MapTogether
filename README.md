@@ -58,7 +58,7 @@ You need to link your Discord for co-op and Claude. The rest works without an ac
 - Generators for rooms, arrays, rings and stairs
 - Snap to objects, mirror, move the pivot, drop to the ground or onto a surface
 - Measure tool that shows the middle of a line or splits it into thirds, fourths and more. Keep the marks on the map and snap objects to them
-- Fill an area: mark a flat area and get the objects that fit it best, already turned the right way
+- Fill an area: mark a flat area and get the objects that fit it best, already turned the right way. It can leave out objects without collision, and you can open the area again to swap what you placed
 - Lasso select, groups and prefabs
 - Find objects by size: type a size like 10x4 in the search, or measure a gap and find the pieces that fit
 - Group rotation: select a few objects and type RX, RY or RZ to turn the whole group around its centre
